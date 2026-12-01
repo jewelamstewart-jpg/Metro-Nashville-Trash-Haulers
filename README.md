@@ -1,6 +1,6 @@
 ## Missed Trash Pickups
 
-This project demonstrates an end-to-end analytics workflow, including data collection, data cleaning, database design, SQL querying, business analysis, data visualization, and slide-deck development. The resulting slide-deck provides actionable insights that can support strategic decision-making for waste management companies, local governments, and community stakeholders.
+This project demonstrates an end-to-end analytics workflow, including data collection, data cleaning, database design, python querying, business analysis, data visualization, and slide-deck development. The resulting slide-deck provides actionable insights that can support strategic decision-making for waste management companies, local governments, and community stakeholders.
 
 ------MAIN PROJECT---------------------------------
 
