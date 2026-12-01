@@ -1,51 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metro Nashville Trash Haulers Market Analysis</title>
 
-# Trash Haulers Market Analysis
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
 
-## Project Overview
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+        }
 
-This project analyzes residential trash hauling providers in the Metro Nashville region, including service areas, pricing trends, loss of revenue, missed pickups, and market opportunities using Python, SQLAlchemy, and Power BI.
+        h1 {
+            color: #001f4d;
+            text-align: center;
+            margin-bottom: 10px;
+        }
 
-## Our Goal
+        h2 {
+            color: #49742a;
+            margin-top: 35px;
+        }
 
-Find the instances of missed pickups, by trash hauler, and location, in order to calculate the neglected zones, and damages owed.​
+        .button-container {
+            text-align: center;
+            margin: 40px 0;
+        }
 
-## Tools Used
+        .button {
+            display: inline-block;
+            margin: 10px;
+            padding: 14px 24px;
+            background-color: #49742a;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
 
-- SQLAlchemy
-- Python
-- Power BI
-- Excel
-- Powerpoint
-- GitHub
+        .button:hover {
+            background-color: #285b03;
+        }
 
+        ul {
+            padding-left: 20px;
+        }
 
-<div class="button-container">
+        .goal-box {
+            background-color: #e2e9dd;
+            padding: 20px;
+            border-left: 5px solid #49742a;
+            border-radius: 6px;
+        }
 
-    <a class="button" href="https://nashss-my.sharepoint.com/:p:/g/personal/jstewart_da18_nashss_onmicrosoft_com/IQDb701OV3hzT7gQEkTSbdkqAby2RKHrlkQdUPd3K4UqZ7E?e=nvSa3w" target="_blank">
-        📑 View Project Presentation
-    </a>
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
 
-    <a class="button" href="https://github.com/jewelamstewart-jpg/Metro-Nashville-Trash-Haulers/blob/main/python/trash_haulers_analysis.py" target="_blank">
-        🐍 Review Python Analysis
-    </a>
+        .skill {
+            background-color: #001f4d;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
 
-    <a class="button" href="https://github.com/jewelamstewart-jpg/Metro-Nashville-Trash-Haulers" target="_blank">
-        📁 View Repository
-    </a>
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Metro Nashville Trash Haulers Market Analysis</h1>
+
+    <h2>Project Overview</h2>
+
+    <p>
+        This project analyzes residential trash hauling providers throughout the
+        Metro Nashville region, focusing on service area performance, pricing trends,
+        missed pickups, revenue loss, damage claims, and market opportunities.
+        Python and SQLAlchemy were used to collect, clean, transform, and analyze
+        complaint data, while Power BI was used to build interactive dashboards
+        that identify operational trends and areas requiring corrective action.
+    </p>
+
+    <h2>Project Goal</h2>
+
+    <div class="goal-box">
+        Identify missed pickup incidents by trash hauler and geographic location
+        to quantify neglected service zones and estimate damages owed due to
+        service failures.
+    </div>
+
+    <div class="button-container">
+
+        <a class="button"
+           href="https://nashss-my.sharepoint.com/:p:/g/personal/jstewart_da18_nashss_onmicrosoft_com/IQDb701OV3hzT7gQEkTSbdkqAby2RKHrlkQdUPd3K4UqZ7E?e=nvSa3w"
+           target="_blank">
+           📑 View Project Presentation
+        </a>
+
+        <a class="button"
+           href="https://github.com/jewelamstewart-jpg/Metro-Nashville-Trash-Haulers/blob/main/python/trash_haulers_analysis.py"
+           target="_blank">
+           🐍 Review Python Analysis
+        </a>
+
+        <a class="button"
+           href="https://github.com/jewelamstewart-jpg/Metro-Nashville-Trash-Haulers"
+           target="_blank">
+           📁 View Repository
+        </a>
+
+        <a class="button"
+           href="https://github.com/jewelamstewart-jpg/Metro-Nashville-Trash-Haulers/blob/main/README.md"
+           target="_blank">
+           📖 Read Project Documentation
+        </a>
+
+    </div>
+
+    <h2>Tools Used</h2>
+
+    <div class="skills-list">
+        <span class="skill">SQLAlchemy</span>
+        <span class="skill">Python</span>
+        <span class="skill">Power BI</span>
+        <span class="skill">Excel</span>
+        <span class="skill">PowerPoint</span>
+        <span class="skill">GitHub</span>
+    </div>
+
+    <h2>Key Insights</h2>
+
+    <ul>
+        <li>
+            Wednesday through Friday consistently exceeded average weekly missed pickup volumes.
+        </li>
+
+        <li>
+            Although a dedicated "Missed Pickup" request category exists, many service failures
+            were logged under secondary complaint categories, creating reporting inconsistencies.
+        </li>
+
+        <li>
+            When reported damages and secondary complaints were combined, estimated damages totaled:
+            <ul>
+                <li>Metro Nashville: $162,800</li>
+                <li>Red River Waste Solutions: $751,000</li>
+                <li>Waste Industries: $58,000</li>
+            </ul>
+        </li>
+
+        <li>
+            The analysis identified significant operational issues associated with
+            Red River Waste Solutions, which later declared bankruptcy amid growing
+            financial obligations tied to service deficiencies.
+        </li>
+    </ul>
+
+    <footer>
+        Data Analytics Portfolio Project | Metro Nashville Waste Collection Analysis
+    </footer>
 
 </div>
 
-## Key Insights
-
-- On average, Wednesday through Friday far exceeded the average missed pickups for the week.​
-- Although a dedicated ‘Missed Pickup’ Request option is available, many missed pick up requests are logged under secondary categories, which skews the data.
-- When Reported Damages and Secondary Complaints are combined, the Approximate Damage Totals for the time series are as follows:​
-    Metro Total: $162,800​
-    Red River Total: $751,000​
-    Waste Ind. Total: $58,000​
-- Red River Waste has since filed bankruptcy and has dissolved due to the amount of fines owed from their missed pickup trend.
-
-## Project Resources
-
-- SQL Analysis
-- Source Repository
+</body>
+</html>
